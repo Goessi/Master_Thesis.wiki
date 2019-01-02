@@ -16,3 +16,4 @@ Welcome to the Master_Thesis wiki!
 #### toDCM(), but a singulary issue happened in reverse [date: 18/12/2018]
 #### add DCM rotation precision in test.py [date: 27/12/2018]
 #### correct DCM rotation precision, in 30 rounds 100 times and 30 rounds 1000 times [date: 28/12/2018]
+#### set functions aside, loglog plots [date: 31/12/2018]
